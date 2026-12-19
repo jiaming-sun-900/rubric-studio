@@ -1,20 +1,13 @@
-// The app mark: a card with three rubric rows, the top one checked off. Drawn
-// inline rather than shipped as an image so it scales, needs no second asset,
-// and picks up the app's indigo from the palette.
+// The app mark: a rubric card, ink outline on paper, its top row checked off
+// in sage. Drawn inline so it follows the theme.
 export default function BrandMark({ className = '' }) {
   return (
     <svg viewBox="0 0 36 36" fill="none" className={className} aria-hidden="true">
-      <rect x="2" y="2" width="32" height="32" rx="8" className="fill-clay-600" />
-      <path
-        d="M9.5 12.5l2.2 2.2 4.3-4.3"
-        stroke="white"
-        strokeWidth="2.2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-      <rect x="19" y="11" width="8.5" height="2.2" rx="1.1" fill="white" opacity="0.95" />
-      <rect x="9.5" y="17.4" width="18" height="2.2" rx="1.1" fill="white" opacity="0.6" />
-      <rect x="9.5" y="23.4" width="12.5" height="2.2" rx="1.1" fill="white" opacity="0.6" />
+      <rect x="3" y="3" width="30" height="30" rx="7" fill="var(--bg)" stroke="var(--fg)" strokeWidth="2" />
+      <path d="M9.5 12.8l2.3 2.3 4.4-4.6" stroke="var(--green)" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="19" y="11.4" width="8.5" height="2.2" rx="1.1" fill="var(--fg)" />
+      <rect x="9.5" y="17.9" width="18" height="2.2" rx="1.1" fill="var(--fg)" opacity="0.45" />
+      <rect x="9.5" y="23.9" width="12.5" height="2.2" rx="1.1" fill="var(--fg)" opacity="0.45" />
     </svg>
   )
 }

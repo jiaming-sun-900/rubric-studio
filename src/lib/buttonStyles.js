@@ -10,45 +10,33 @@
 //   btn({ size: 'sm' })            → compact (header / dense areas)
 
 const base =
-  'inline-flex items-center justify-center rounded-lg font-semibold shadow-sm transition duration-150 ease-out hover:-translate-y-0.5 hover:shadow-md disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 disabled:hover:shadow-sm'
+  'inline-flex items-center justify-center rounded-xl border-2 border-ink font-semibold whitespace-nowrap shadow-[4px_4px_0_var(--fg)] transition duration-75 ease-out hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--fg)] active:translate-x-[4px] active:translate-y-[4px] active:shadow-[0_0_0_var(--fg)] disabled:cursor-not-allowed disabled:opacity-45 disabled:hover:translate-x-0 disabled:hover:translate-y-0 disabled:hover:shadow-[4px_4px_0_var(--fg)]'
 
 const sizes = {
-  md: 'px-6 py-3 text-base',
-  sm: 'px-3 py-1.5 text-base',
+  md: 'px-6 py-2.5 text-lg',
+  sm: 'px-2.5 py-0.5 text-base sm:px-3 sm:py-1',
 }
 
+// Ivory & Ink retro buttons: an ink outline and a hard shadow the button
+// presses into. One solid ink button per page (primary: Submit); the rest are
+// paper. Signal colors appear only where the action is about that state.
 const variants = {
-  primary: 'bg-clay-600 text-white hover:bg-clay-700',
-  secondary: 'border-2 border-cream-300 bg-white text-slate-700 hover:bg-cream',
-  // Soft neutral fill: reads as a real button on the light header without
-  // competing with the solid-indigo primary or the indigo nav highlights.
-  // Hover hints at ending the session with a subtle rose tint.
-  neutral: 'border-2 border-cream-300 bg-white text-slate-600 hover:bg-rose-50 hover:text-rose-700 hover:border-rose-400',
-  // Yellow, matching the "Draft" status badge — used for Save draft. Base is the
-  // original amber-400; hover is a midpoint toward amber-500 so it darkens gently
-  // instead of jumping to the full (too-dark) amber-500.
-  draft: 'bg-amber-400 text-amber-950 hover:bg-[#f8b117]',
-  success: 'bg-emerald-600 text-white hover:bg-emerald-700',
-  danger: 'bg-rose-600 text-white hover:bg-rose-700',
-  // Rose outline (not solid) — a softer destructive action like "Clear all"
-  // that shouldn't shout as loud as the solid-red confirm button.
-  dangerSoft: 'border-2 border-rose-300 bg-white text-rose-600 hover:bg-rose-50 hover:text-rose-700 hover:border-rose-400',
+  primary: 'bg-ink text-white',
+  secondary: 'bg-white text-ink',
+  neutral: 'bg-white text-ink',
+  draft: 'bg-white text-ink',
+  success: 'bg-white text-ink',
+  danger: 'bg-rose-600 text-white',
+  dangerSoft: 'bg-white text-rose-600',
 }
 
 export function btn({ variant = 'primary', size = 'md' } = {}) {
   return `${base} ${sizes[size]} ${variants[variant]}`
 }
 
-// Small buttons used inside repeatable list fields (TaggedListField,
-// CitationsField). Both were louder than the job:
-//   * Add    → a solid clay-600 fill, identical to the page's one real Submit.
-//     The comment here always said "light indigo tint fill + indigo text"; the
-//     code had drifted off it. Now there is exactly one solid indigo button per
-//     page, and it is Submit.
-//   * Remove → a solid red fill, which made "delete one row of a list" the most
-//     saturated thing on the form. It is now the same quiet icon button as the
-//     row delete in the submissions table, so one affordance means one thing.
+// Small buttons inside repeatable list fields (TaggedListField,
+// CitationsField): a quiet tinted Add, and Remove as a plain icon button.
 export const listAddBtn =
-  'rounded-lg border-2 border-clay-100 bg-clay-50 px-3 py-1.5 text-base font-semibold text-clay-700 transition duration-150 ease-out hover:-translate-y-0.5 hover:border-clay-200 hover:bg-clay-100 hover:shadow-sm'
+  'rounded-lg border border-clay-300 bg-clay-50 px-3 py-1 text-base font-semibold text-ink transition hover:bg-clay-100'
 export const listRemoveBtn =
   'shrink-0 rounded-md p-2 text-rose-600 transition hover:bg-rose-50'

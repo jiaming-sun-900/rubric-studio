@@ -80,7 +80,7 @@ export default function CitationsField({
           // trash is the fixed (shrink-0) icon column.
           <div
             key={row._key ?? index}
-            className="rounded-lg border-2 border-cream-200 bg-cream/40 p-3"
+            className="rounded-lg border-2 border-cream-200 bg-cream-100 p-3"
           >
             <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
               <div className="sm:flex-1">

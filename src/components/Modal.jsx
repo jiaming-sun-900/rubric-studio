@@ -147,7 +147,7 @@ export default function Modal({
 
   return (
     <div
-      className="fixed inset-0 z-20 overflow-y-auto overscroll-contain bg-slate-900/40"
+      className="fixed inset-0 z-20 overflow-y-auto overscroll-contain bg-[color-mix(in_srgb,var(--ink)_45%,transparent)]"
       onPointerDown={(e) => {
         pressedOnBackdrop.current = !panel.current?.contains(e.target)
       }}

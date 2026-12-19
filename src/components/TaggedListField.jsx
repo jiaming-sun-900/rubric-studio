@@ -90,7 +90,7 @@ export default function TaggedListField({
         {rows.map((row, index) => (
           <div
             key={row._key ?? index}
-            className="space-y-2 rounded-lg border-2 border-cream-200 bg-cream/40 p-3"
+            className="space-y-2 rounded-lg border-2 border-cream-200 bg-cream-100 p-3"
           >
             {/* Top row: tag dropdown (left) + Remove (right) */}
             <div className="flex items-center justify-between gap-3">

@@ -40,6 +40,15 @@ lives in the visitor's own `localStorage`, and a Contributor / Reviewer switch i
 the header lets one visitor see both halves. It starts empty, and Reset demo
 empties it again.
 
+## Design
+
+Styled in Ivory & Ink, the design language of my other sites: ivory paper and
+ink, Newsreader throughout, hard-shadow buttons, and color only for state
+(sage for submitted, ochre for drafts, brick for destructive actions). The
+theme toggle swaps ink and ivory and shares its saved choice with my other
+sites. The link-preview card is `tools/og.html`, rendered by
+`tools/render-og.sh`.
+
 ## Stack
 
 React 19, Vite 8, Tailwind CSS 3, React Router 7. No backend, no build-time secrets.

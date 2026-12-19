@@ -7,6 +7,7 @@ import BrandMark from './BrandMark'
 import ConfirmDialog from './ConfirmDialog'
 import IntroLetter from './IntroLetter'
 import RoleSwitch from './RoleSwitch'
+import ThemeToggle from './ThemeToggle'
 
 // The intro letter shows itself once per visitor. Dismissing it is remembered,
 // and "About this demo" in the banner opens it again.
@@ -96,7 +97,7 @@ export default function Layout() {
 
   const linkClass = ({ isActive }) =>
     `rounded-md px-3 py-1.5 text-base font-medium transition ${
-      isActive ? 'bg-clay-50 text-clay-700' : 'text-slate-600 hover:bg-cream-200 hover:text-slate-900'
+      isActive ? 'bg-clay-100 text-ink' : 'text-slate-600 hover:bg-cream-200 hover:text-slate-900'
     }`
 
   // "Submissions" covers the whole contributor area, not just /dashboard. A
@@ -125,8 +126,8 @@ export default function Layout() {
               className="order-1 mr-auto flex shrink-0 items-center gap-2.5 sm:order-none sm:mr-0"
               aria-label="Rubric Studio home"
             >
-              <BrandMark className="h-11 w-11 shrink-0" />
-              <span className="whitespace-nowrap text-2xl font-semibold tracking-tight text-ink">
+              <BrandMark className="h-9 w-9 shrink-0 sm:h-11 sm:w-11" />
+              <span className="whitespace-nowrap text-xl font-semibold text-ink sm:text-2xl">
                 Rubric Studio
               </span>
             </Link>
@@ -156,6 +157,7 @@ export default function Layout() {
             >
               Reset demo
             </button>
+            <ThemeToggle className="order-5 ml-auto -mr-1.5 sm:order-none sm:ml-0 sm:mr-0" />
           </div>
         </div>
       </header>

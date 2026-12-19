@@ -158,7 +158,7 @@ export default function Dashboard() {
             {/* Header text is slate-600: slate-500 on the header's grey fill is
                 4.4:1, just short of what 16px text needs. */}
             <table className="min-w-full divide-y-2 divide-cream-200 text-base">
-              <thead className="bg-cream text-left text-base font-semibold uppercase tracking-wide text-slate-600">
+              <thead className="bg-cream text-left text-base font-normal italic text-slate-500">
                 <tr>
                   <th className="whitespace-nowrap px-4 py-3">Question Type</th>
                   <th className="px-4 py-3">Application</th>

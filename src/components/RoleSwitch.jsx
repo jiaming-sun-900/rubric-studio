@@ -43,12 +43,12 @@ export default function RoleSwitch({ isAdmin, onChange }) {
     <div
       role="group"
       aria-label="View the app as"
-      className="relative inline-flex rounded-full bg-cream-200 p-1 ring-1 ring-slate-900/5"
+      className="relative inline-flex rounded-full bg-cream-200 p-1 ring-1 ring-cream-200"
     >
       <span
         aria-hidden="true"
         style={thumb ? { left: thumb.left, width: thumb.width } : { opacity: 0 }}
-        className={`absolute bottom-1 top-1 rounded-full bg-white shadow-[0_1px_3px_rgba(15,23,42,0.14)] ${
+        className={`absolute bottom-1 top-1 rounded-full bg-white ring-1 ring-ink ${
           ready
             ? 'transition-[left,width] duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none'
             : ''

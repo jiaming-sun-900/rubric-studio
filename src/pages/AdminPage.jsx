@@ -300,7 +300,7 @@ export default function AdminPage() {
                   page sideways wherever the table was wider than the screen. */}
               <div className="relative hidden overflow-x-auto rounded-xl border-2 border-cream-200 bg-white shadow-sm lg:block">
                 <table className="min-w-full divide-y-2 divide-cream-200 text-base">
-                  <thead className="bg-cream text-left text-base font-semibold uppercase tracking-wide text-slate-600">
+                  <thead className="bg-cream text-left text-base font-normal italic text-slate-500">
                     <tr>
                       <th className="whitespace-nowrap px-4 py-3">Contributor</th>
                       <th className="whitespace-nowrap px-4 py-3">Question Type</th>

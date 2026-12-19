@@ -24,7 +24,7 @@ export default function ExampleButton({ onClick, label = 'Example', ariaLabel, c
       type="button"
       onClick={onClick}
       aria-label={ariaLabel}
-      className={`inline-flex items-center justify-center rounded-md bg-emerald-100 px-2.5 py-1 text-base font-semibold text-emerald-700 shadow-sm transition duration-150 ease-out hover:-translate-y-0.5 hover:bg-emerald-200 hover:shadow-md focus:outline-none focus-visible:ring-2 focus-visible:ring-clay-400 ${className}`}
+      className={`inline-flex items-center justify-center rounded-md border border-clay-300 bg-clay-50 px-2.5 py-0.5 text-base italic text-ink transition hover:bg-clay-100 ${className}`}
     >
       {label}
     </button>
