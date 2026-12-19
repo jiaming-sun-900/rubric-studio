@@ -43,8 +43,10 @@ empties it again.
 ## Design
 
 Styled in Ivory & Ink, the design language of my other sites: ivory paper and
-ink, Newsreader throughout, hard-shadow buttons, and color only for state
-(sage for submitted, ochre for drafts, brick for destructive actions). The
+ink, Newsreader throughout, paper buttons with a hard ink shadow, one accent
+(signature purple) for where you are and what you can act on, and signal
+colors for state (sage for submitted, ochre for drafts, brick for destructive
+actions). The
 theme toggle swaps ink and ivory and shares its saved choice with my other
 sites. The link-preview card is `tools/og.html`, rendered by
 `tools/render-og.sh`.

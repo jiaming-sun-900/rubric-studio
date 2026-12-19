@@ -97,7 +97,7 @@ export default function Layout() {
 
   const linkClass = ({ isActive }) =>
     `rounded-md px-3 py-1.5 text-base font-medium transition ${
-      isActive ? 'bg-clay-100 text-ink' : 'text-slate-600 hover:bg-cream-200 hover:text-slate-900'
+      isActive ? 'bg-clay-100 text-clay-700' : 'text-slate-600 hover:bg-cream-200 hover:text-slate-900'
     }`
 
   // "Submissions" covers the whole contributor area, not just /dashboard. A

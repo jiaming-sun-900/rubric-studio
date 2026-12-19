@@ -17,11 +17,11 @@ const sizes = {
   sm: 'px-2.5 py-0.5 text-base sm:px-3 sm:py-1',
 }
 
-// Ivory & Ink retro buttons: an ink outline and a hard shadow the button
-// presses into. One solid ink button per page (primary: Submit); the rest are
-// paper. Signal colors appear only where the action is about that state.
+// Ivory & Ink retro buttons: paper, an ink outline and a hard ink shadow the
+// button presses into. Every action button looks the same; only a destructive
+// confirm is filled (brick), and Clear all has brick text.
 const variants = {
-  primary: 'bg-ink text-white',
+  primary: 'bg-white text-ink',
   secondary: 'bg-white text-ink',
   neutral: 'bg-white text-ink',
   draft: 'bg-white text-ink',
@@ -37,6 +37,6 @@ export function btn({ variant = 'primary', size = 'md' } = {}) {
 // Small buttons inside repeatable list fields (TaggedListField,
 // CitationsField): a quiet tinted Add, and Remove as a plain icon button.
 export const listAddBtn =
-  'rounded-lg border border-clay-300 bg-clay-50 px-3 py-1 text-base font-semibold text-ink transition hover:bg-clay-100'
+  'rounded-lg border border-clay-300 bg-clay-50 px-3 py-1 text-base font-semibold text-clay-700 transition hover:bg-clay-100'
 export const listRemoveBtn =
   'shrink-0 rounded-md p-2 text-rose-600 transition hover:bg-rose-50'

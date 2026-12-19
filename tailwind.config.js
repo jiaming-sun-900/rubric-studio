@@ -5,7 +5,10 @@
 // for text grays) so the components did not need rewriting; what they point at
 // changed:
 //   white, cream  -> the paper (ivory, or ink in dark mode)
-//   clay, ink     -> the ink, and ink-into-paper tints for quiet fills
+//   clay          -> the one accent, signature purple: where you are, what
+//                    you can act on (active nav, the role switch, links,
+//                    focused inputs, Example and Tip)
+//   ink           -> the ink
 //   slate         -> ink tints for secondary text
 //   rose, emerald, amber -> the three signal colors (wrong, done, draft)
 const shadowPop = '0 10px 30px color-mix(in srgb, var(--fg) 14%, transparent)'
@@ -26,14 +29,14 @@ export default {
           300: 'var(--t35)',
         },
         clay: {
-          50: 'var(--t08)',
-          100: 'var(--t12)',
-          200: 'var(--t20)',
-          300: 'var(--t35)',
-          400: 'var(--fg)',
-          500: 'var(--fg)',
-          600: 'var(--fg)',
-          700: 'var(--fg)',
+          50: 'var(--purple08)',
+          100: 'var(--purple14)',
+          200: 'var(--purple30)',
+          300: 'var(--purple50)',
+          400: 'var(--purple)',
+          500: 'var(--purple)',
+          600: 'var(--purple)',
+          700: 'var(--purple)',
         },
         ink: 'var(--fg)',
         slate: {

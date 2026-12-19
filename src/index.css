@@ -12,6 +12,7 @@
   --green: #4f7d52;
   --amber: #b07f22;
   --red: #a8483a;
+  --purple: #6b3fb8;
   --ease: cubic-bezier(0.65, 0, 0.35, 1);
 }
 [data-theme='dark'] {
@@ -20,6 +21,7 @@
   --green: #6c9c6f;
   --amber: #c99a3e;
   --red: #d0705f;
+  --purple: #a88be6;
 }
 :root {
   --t04: color-mix(in srgb, var(--fg) 4%, var(--bg));
@@ -36,6 +38,10 @@
   --amberbg: color-mix(in srgb, var(--amber) 16%, var(--bg));
   --redbg: color-mix(in srgb, var(--red) 15%, var(--bg));
   --red50: color-mix(in srgb, var(--red) 50%, var(--bg));
+  --purple08: color-mix(in srgb, var(--purple) 8%, var(--bg));
+  --purple14: color-mix(in srgb, var(--purple) 14%, var(--bg));
+  --purple30: color-mix(in srgb, var(--purple) 30%, var(--bg));
+  --purple50: color-mix(in srgb, var(--purple) 50%, var(--bg));
 }
 html {
   color-scheme: light;
