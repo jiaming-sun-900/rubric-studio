@@ -47,8 +47,7 @@ cool near-white page and indigo accent of the original Mimir Benchmark, white
 cards, ink text in Inter, flat buttons that darken on hover, indigo for
 where you are and what you can act on,
 and signal colors for state (green for submitted, ochre for drafts, brick for
-destructive actions). The theme toggle switches to a dark mode and shares its
-saved choice with my other sites. The link-preview card is `tools/og.html`,
+destructive actions). The link-preview card is `tools/og.html`,
 rendered by `tools/render-og.sh`.
 
 ## Stack

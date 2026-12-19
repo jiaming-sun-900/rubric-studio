@@ -7,7 +7,6 @@ import BrandMark from './BrandMark'
 import ConfirmDialog from './ConfirmDialog'
 import IntroLetter from './IntroLetter'
 import RoleSwitch from './RoleSwitch'
-import ThemeToggle from './ThemeToggle'
 
 // The intro letter shows itself once per visitor. Dismissing it is remembered,
 // and "About this demo" in the banner opens it again.
@@ -157,7 +156,6 @@ export default function Layout() {
             >
               Reset demo
             </button>
-            <ThemeToggle className="order-5 ml-auto -mr-1.5 sm:order-none sm:ml-0 sm:mr-0" />
           </div>
         </div>
       </header>

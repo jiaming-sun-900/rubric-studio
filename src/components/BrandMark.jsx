@@ -1,5 +1,5 @@
 // The app mark: a rubric card, ink outline on paper, its top row checked off
-// in sage. Drawn inline so it follows the theme.
+// in sage. Drawn inline so it picks up the palette.
 export default function BrandMark({ className = '' }) {
   return (
     <svg viewBox="0 0 36 36" fill="none" className={className} aria-hidden="true">

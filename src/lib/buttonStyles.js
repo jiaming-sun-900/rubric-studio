@@ -1,13 +1,12 @@
 // Shared button styling so every action button across the app looks and behaves
-// the same: consistent size + shape, and clear hover feedback (the button lifts
-// slightly, its shadow grows, and the background darkens). Works for both
-// <button> and react-router <Link> elements — just spread it into className.
+// the same: consistent size and shape, and a darker shade on hover. Works for
+// both <button> and react-router <Link> elements: spread it into className.
 //
-//   btn()                          → primary (indigo), medium
-//   btn({ variant: 'secondary' })  → outlined (Save draft, Cancel, Sign out)
-//   btn({ variant: 'success' })    → green (Export CSV)
-//   btn({ variant: 'danger' })     → red (destructive confirm)
-//   btn({ size: 'sm' })            → compact (header / dense areas)
+//   btn()                          -> primary (filled indigo), medium
+//   btn({ variant: 'secondary' })  -> white with a hairline border (Save draft, Cancel)
+//   btn({ variant: 'danger' })     -> filled red (destructive confirm)
+//   btn({ variant: 'dangerSoft' }) -> red outline (Clear all)
+//   btn({ size: 'sm' })            -> compact (header)
 
 const base =
   'inline-flex items-center justify-center rounded-lg font-semibold whitespace-nowrap transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50'
