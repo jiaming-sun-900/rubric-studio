@@ -29,7 +29,7 @@ export default function Field({
   // in disabled controls, and slate-500 on the grey fill fell short of a
   // readable contrast for what is, at that point, the content of the page.
   const base =
-    'w-full rounded-lg border-2 border-cream-300 bg-white px-3 py-2 text-base shadow-sm transition placeholder:text-slate-400 focus:border-clay-400 focus:outline-none focus:ring-2 focus:ring-clay-100 disabled:cursor-not-allowed disabled:bg-cream-200 disabled:text-slate-600 disabled:opacity-100'
+    'w-full rounded-lg border-2 border-cream-300 bg-white px-3 py-2 text-base shadow-sm transition placeholder:text-slate-400 focus:border-clay-400 focus:outline-none focus:ring-2 focus:ring-clay-100 disabled:cursor-not-allowed disabled:bg-cream-150 disabled:text-slate-600 disabled:opacity-100'
 
   const shared = {
     id,

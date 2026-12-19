@@ -26,6 +26,7 @@ export default {
         cream: {
           DEFAULT: 'var(--bg)',
           100: 'var(--t04)',
+          150: 'var(--t08)',
           200: 'var(--t20)',
           300: 'var(--t35)',
         },

@@ -10,24 +10,24 @@
 //   btn({ size: 'sm' })            → compact (header / dense areas)
 
 const base =
-  'inline-flex items-center justify-center rounded-xl border-2 border-ink font-semibold whitespace-nowrap shadow-[4px_4px_0_var(--fg)] transition duration-75 ease-out hover:translate-x-[2px] hover:translate-y-[2px] hover:shadow-[2px_2px_0_var(--fg)] active:translate-x-[4px] active:translate-y-[4px] active:shadow-[0_0_0_var(--fg)] disabled:cursor-not-allowed disabled:opacity-45 disabled:hover:translate-x-0 disabled:hover:translate-y-0 disabled:hover:shadow-[4px_4px_0_var(--fg)]'
+  'inline-flex items-center justify-center rounded-lg font-semibold whitespace-nowrap transition-colors duration-150 disabled:cursor-not-allowed disabled:opacity-50'
 
 const sizes = {
-  md: 'px-6 py-2.5 text-lg',
-  sm: 'px-2.5 py-0.5 text-base sm:px-3 sm:py-1',
+  md: 'px-5 py-2.5 text-base',
+  sm: 'px-3 py-1.5 text-[15px]',
 }
 
-// Ivory & Ink retro buttons: paper, an ink outline and a hard ink shadow the
-// button presses into. Every action button looks the same; only a destructive
-// confirm is filled (brick), and Clear all has brick text.
+// Flat buttons, the kind people know from every web form: a filled indigo
+// primary, white secondaries with a hairline border, and a darker shade on
+// hover. Red only for destructive actions.
 const variants = {
-  primary: 'bg-white text-ink',
-  secondary: 'bg-white text-ink',
-  neutral: 'bg-white text-ink',
-  draft: 'bg-white text-ink',
-  success: 'bg-white text-ink',
-  danger: 'bg-rose-600 text-white',
-  dangerSoft: 'bg-white text-rose-600',
+  primary: 'bg-clay-600 text-white hover:bg-clay-700',
+  secondary: 'border border-cream-300 bg-white text-ink hover:border-clay-300 hover:bg-clay-50',
+  neutral: 'border border-cream-300 bg-white text-ink hover:border-clay-300 hover:bg-clay-50',
+  draft: 'border border-cream-300 bg-white text-ink hover:border-clay-300 hover:bg-clay-50',
+  success: 'border border-cream-300 bg-white text-ink hover:border-clay-300 hover:bg-clay-50',
+  danger: 'bg-rose-600 text-white hover:brightness-90',
+  dangerSoft: 'border border-rose-300 bg-white text-rose-600 hover:bg-rose-50',
 }
 
 export function btn({ variant = 'primary', size = 'md' } = {}) {

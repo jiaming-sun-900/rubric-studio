@@ -67,7 +67,7 @@ export default function TaggedListField({
 
   // The text colour is one class or the other, never both: see Field.
   const inputBase =
-    'w-full rounded-lg border-2 border-cream-300 bg-white px-3 py-2 text-base shadow-sm transition placeholder:text-slate-400 focus:border-clay-400 focus:outline-none focus:ring-2 focus:ring-clay-100 disabled:cursor-not-allowed disabled:bg-cream-200 disabled:text-slate-600 disabled:opacity-100'
+    'w-full rounded-lg border-2 border-cream-300 bg-white px-3 py-2 text-base shadow-sm transition placeholder:text-slate-400 focus:border-clay-400 focus:outline-none focus:ring-2 focus:ring-clay-100 disabled:cursor-not-allowed disabled:bg-cream-150 disabled:text-slate-600 disabled:opacity-100'
 
   return (
     <div

@@ -44,7 +44,7 @@ empties it again.
 
 A plain, familiar interface, since experts fill in forms here for hours: the
 cool near-white page and indigo accent of the original Mimir Benchmark, white
-cards, ink text in Inter, white buttons with a hard ink shadow, indigo for
+cards, ink text in Inter, flat buttons that darken on hover, indigo for
 where you are and what you can act on,
 and signal colors for state (green for submitted, ochre for drafts, brick for
 destructive actions). The theme toggle switches to a dark mode and shares its

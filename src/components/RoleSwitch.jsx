@@ -43,12 +43,12 @@ export default function RoleSwitch({ isAdmin, onChange }) {
     <div
       role="group"
       aria-label="View the app as"
-      className="relative inline-flex rounded-full border-2 border-ink bg-white p-1 shadow-[3px_3px_0_var(--fg)]"
+      className="relative inline-flex rounded-lg bg-cream-150 p-1"
     >
       <span
         aria-hidden="true"
         style={thumb ? { left: thumb.left, width: thumb.width } : { opacity: 0 }}
-        className={`absolute bottom-1 top-1 rounded-full bg-clay-600 shadow-[inset_0_-2px_0_rgba(0,0,0,0.18)] ${
+        className={`absolute bottom-1 top-1 rounded-md bg-white ring-1 ring-cream-300 ${
           ready
             ? 'transition-[left,width] duration-300 ease-[cubic-bezier(0.32,0.72,0,1)] motion-reduce:transition-none'
             : ''
@@ -63,8 +63,8 @@ export default function RoleSwitch({ isAdmin, onChange }) {
             type="button"
             aria-pressed={active}
             onClick={() => onChange(option.value)}
-            className={`relative z-10 rounded-full px-4 py-1.5 text-base font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay-400 ${
-              active ? 'text-white font-semibold' : 'text-slate-600 hover:text-clay-700'
+            className={`relative z-10 rounded-md px-3.5 py-1 text-[15px] font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay-400 ${
+              active ? 'text-clay-700 font-semibold' : 'text-slate-600 hover:text-ink'
             }`}
           >
             {option.label}
