@@ -1,11 +1,12 @@
 /** @type {import('tailwindcss').Config} */
-// Ivory & Ink. Every color is a CSS variable from src/index.css, so the light
+// Every color is a CSS variable from src/index.css, so the light
 // and dark themes are one swap of --bg and --fg. The old token names stay
 // (cream for the paper and its hairlines, clay for the former accent, slate
 // for text grays) so the components did not need rewriting; what they point at
 // changed:
-//   white, cream  -> the paper (ivory, or ink in dark mode)
-//   clay          -> the one accent, signature purple: where you are, what
+//   white         -> the surface of cards, inputs and buttons
+//   cream         -> the page
+//   clay          -> the one accent, a plain blue: where you are, what
 //                    you can act on (active nav, the role switch, links,
 //                    focused inputs, Example and Tip)
 //   ink           -> the ink
@@ -21,7 +22,7 @@ export default {
         serif: ['Newsreader', '"Times New Roman"', 'serif'],
       },
       colors: {
-        white: 'var(--bg)',
+        white: 'var(--surface)',
         cream: {
           DEFAULT: 'var(--bg)',
           100: 'var(--t04)',
@@ -29,14 +30,14 @@ export default {
           300: 'var(--t35)',
         },
         clay: {
-          50: 'var(--purple08)',
-          100: 'var(--purple14)',
-          200: 'var(--purple30)',
-          300: 'var(--purple50)',
-          400: 'var(--purple)',
-          500: 'var(--purple)',
-          600: 'var(--purple)',
-          700: 'var(--purple)',
+          50: 'var(--accent08)',
+          100: 'var(--accent14)',
+          200: 'var(--accent30)',
+          300: 'var(--accent50)',
+          400: 'var(--accent)',
+          500: 'var(--accent)',
+          600: 'var(--accent)',
+          700: 'var(--accent)',
         },
         ink: 'var(--fg)',
         slate: {

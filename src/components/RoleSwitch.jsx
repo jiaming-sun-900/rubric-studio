@@ -64,7 +64,7 @@ export default function RoleSwitch({ isAdmin, onChange }) {
             aria-pressed={active}
             onClick={() => onChange(option.value)}
             className={`relative z-10 rounded-full px-4 py-1.5 text-base font-medium transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay-400 ${
-              active ? 'text-[var(--bg)] font-semibold' : 'text-slate-600 hover:text-clay-700'
+              active ? 'text-white font-semibold' : 'text-slate-600 hover:text-clay-700'
             }`}
           >
             {option.label}
