@@ -11,7 +11,7 @@ export default function ThemeToggle({ className = '' }) {
     const root = document.documentElement
     if (next) root.dataset.theme = 'dark'
     else delete root.dataset.theme
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next ? '#1f1e1d' : '#f7f7f5')
+    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', next ? '#1f1e1d' : '#f3f6f9')
     try {
       localStorage.setItem('theme', next ? 'dark' : 'light')
     } catch {

@@ -30,7 +30,7 @@ export default function ExampleSection({ heading, text, items, ordered }) {
           stays 16px). On a phone it steps down to 20px so that "Nice-to-have
           components" fits on one line. It is a real heading, so a screen reader
           can move from section to section. */}
-      <h2 className="text-xl font-bold tracking-tight text-clay-700 sm:text-2xl">{heading}</h2>
+      <h2 className="text-lg font-semibold tracking-tight text-ink sm:text-xl">{heading}</h2>
       {prose ? (
         <p className="mt-1 break-words text-base leading-relaxed text-slate-800">
           {display(text)}

@@ -2,20 +2,22 @@
 @tailwind components;
 @tailwind utilities;
 
-/* A working tool, so the paper is a plain near-white rather than ivory: page
-   --bg, cards and inputs --surface. Ink for text, one conventional blue
-   accent, and signal colors for state. Dark mode swaps paper and ink. */
+/* A working tool, so it looks like one: the cool near-white page and indigo
+   accent of the original Mimir Benchmark, white cards and inputs, ink text in
+   a plain sans-serif, and signal colors for state. Dark mode swaps paper and
+   ink. */
 :root {
   --ivory: #f0eee6;
   --ink: #1f1e1d;
-  --paper: #f7f7f5;
+  --paper: #f3f6f9;
   --bg: var(--paper);
   --surface: #ffffff;
   --fg: var(--ink);
   --green: #4f7d52;
   --amber: #b07f22;
   --red: #a8483a;
-  --accent: #2563c9;
+  --accent: #4f46e5;
+  --accent-strong: #4338ca;
   --ease: cubic-bezier(0.65, 0, 0.35, 1);
 }
 [data-theme='dark'] {
@@ -25,7 +27,8 @@
   --green: #6c9c6f;
   --amber: #c99a3e;
   --red: #d0705f;
-  --accent: #7ea6f2;
+  --accent: #8b8ff8;
+  --accent-strong: #a5a8fb;
 }
 :root {
   --t04: color-mix(in srgb, var(--fg) 4%, var(--bg));
@@ -49,7 +52,7 @@
 }
 html {
   color-scheme: light;
-  font-size: 18px;
+  font-size: 16px;
 }
 [data-theme='dark'] {
   color-scheme: dark;
@@ -63,8 +66,8 @@ body,
 
 body {
   margin: 0;
-  font-family: 'Newsreader', 'Times New Roman', serif;
-  font-variation-settings: 'opsz' 16;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-feature-settings: 'cv11', 'ss01';
   background-color: var(--bg);
   color: var(--fg);
   transition:
@@ -73,7 +76,7 @@ body {
 }
 h1,
 h2 {
-  font-variation-settings: 'opsz' 48;
+  letter-spacing: -0.015em;
 }
 
 /* No focus rings on buttons, inputs and links; the input's own border change

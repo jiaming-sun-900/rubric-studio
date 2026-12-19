@@ -6,7 +6,7 @@
 // changed:
 //   white         -> the surface of cards, inputs and buttons
 //   cream         -> the page
-//   clay          -> the one accent, a plain blue: where you are, what
+//   clay          -> the one accent, the original Mimir indigo: where you are, what
 //                    you can act on (active nav, the role switch, links,
 //                    focused inputs, Example and Tip)
 //   ink           -> the ink
@@ -18,8 +18,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        sans: ['Newsreader', '"Times New Roman"', 'serif'],
-        serif: ['Newsreader', '"Times New Roman"', 'serif'],
+        sans: ['Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
+        serif: ['Inter', 'system-ui', 'sans-serif'],
       },
       colors: {
         white: 'var(--surface)',
@@ -37,7 +37,7 @@ export default {
           400: 'var(--accent)',
           500: 'var(--accent)',
           600: 'var(--accent)',
-          700: 'var(--accent)',
+          700: 'var(--accent-strong)',
         },
         ink: 'var(--fg)',
         slate: {

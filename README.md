@@ -42,9 +42,10 @@ empties it again.
 
 ## Design
 
-A plain, familiar interface, since experts fill in forms here for hours: a
-near-white page with white cards, ink text in Newsreader, paper buttons with
-a hard ink shadow, one blue accent for where you are and what you can act on,
+A plain, familiar interface, since experts fill in forms here for hours: the
+cool near-white page and indigo accent of the original Mimir Benchmark, white
+cards, ink text in Inter, white buttons with a hard ink shadow, indigo for
+where you are and what you can act on,
 and signal colors for state (green for submitted, ochre for drafts, brick for
 destructive actions). The theme toggle switches to a dark mode and shares its
 saved choice with my other sites. The link-preview card is `tools/og.html`,
